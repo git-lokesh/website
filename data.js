@@ -91,7 +91,7 @@ window.PORTFOLIO_DATA = {
     {
       label: "LinkedIn",
       value: "Lokesh D",
-      href: "https://www.linkedin.com/in/lokesh-d-191266258"
+      href: "https://www.linkedin.com/in/real-lokesh-d/"
     }
   ]
 };
