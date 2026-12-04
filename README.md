@@ -11,6 +11,7 @@ website/
 ├── index.html          Page layout and static Hero / About copy
 ├── data.js             Portfolio data (experience, projects, contacts)
 ├── favicon.svg         Browser tab icon (light and dark theme aware)
+├── fonts/              Self-hosted JetBrainsMono Nerd Font Mono files
 ├── styles/
 │   └── styles.css      Stylesheet with light/dark tokens and responsive rules
 ├── scripts/
