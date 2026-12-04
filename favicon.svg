@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
+  <style>
+    .tile { fill: #ffffff; stroke: #dcd8cc; }
+    .ink { fill: #191815; }
+    .muted { fill: #a8a293; }
+    .accent { fill: #1d4e6b; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #1d1d1a; stroke: #2f2e29; }
+      .ink { fill: #eceae2; }
+      .muted { fill: #545148; }
+      .accent { fill: #74a4c4; }
+    }
+  </style>
+  <rect class="tile" x="0.5" y="0.5" width="27" height="27" rx="5.5" />
+  <rect class="ink" x="7" y="7" width="4" height="4" rx="1" />
+  <rect class="ink" x="8.25" y="11" width="1.5" height="7" />
+  <rect class="ink" x="7" y="18" width="4" height="4" rx="1" />
+  <rect class="ink" x="11" y="19.25" width="6" height="1.5" />
+  <rect class="accent" x="17" y="18" width="4" height="4" rx="1" />
+  <rect class="muted" x="14" y="8" width="7" height="2" rx="1" />
+  <rect class="muted" x="14" y="12.5" width="4.5" height="2" rx="1" />
+</svg>
